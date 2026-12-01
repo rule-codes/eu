@@ -1,0 +1,10 @@
+# .github/metadata.yaml
+description: "Shared root namespace for the legal acts of the European Union."
+topics:
+  - standards
+  - eu
+  - legislation
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
